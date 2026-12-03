@@ -1,8 +1,0 @@
-<resources>
-    <color name="hub_primary">#455A64</color>
-    <color name="hub_on_primary">#FFFFFF</color>
-    <color name="hub_background">#F5F7F8</color>
-    <color name="hub_surface">#FFFFFF</color>
-    <color name="hub_text">#182126</color>
-    <color name="hub_accent">#008577</color>
-</resources>

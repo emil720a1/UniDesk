@@ -1,7 +1,0 @@
-<resources>
-    <string name="app_name">Utility Hub</string>
-    <string name="currency_title">Конвертер валют</string>
-    <string name="passwords_title">Паролі</string>
-    <string name="settings_title">Налаштування</string>
-    <string name="page_indicator">Сторінка %1$d з %2$d</string>
-</resources>
