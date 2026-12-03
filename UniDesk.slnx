@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="UniDesk.Application/UniDesk.Application.csproj" />
+  <Project Path="UniDesk.Domain/UniDesk.Domain.csproj" />
+  <Project Path="UniDesk.Infrastructure/UniDesk.Infrastructure.csproj" />
+  <Project Path="UniDesk.Tests/UniDesk.Tests.csproj" />
+  <Project Path="UniDesk.Web/UniDesk.Web.csproj" />
+</Solution>
