@@ -1,0 +1,7 @@
+<resources>
+    <string-array name="task_filters">
+        <item>@string/filter_all</item>
+        <item>@string/filter_open</item>
+        <item>@string/filter_done</item>
+    </string-array>
+</resources>

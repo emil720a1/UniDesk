@@ -1,0 +1,27 @@
+<resources>
+    <style name="Theme.UtilityHub.Light" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/hub_primary</item>
+        <item name="colorPrimaryVariant">#263238</item>
+        <item name="colorOnPrimary">@color/hub_on_primary</item>
+        <item name="colorSecondary">@color/hub_accent</item>
+        <item name="android:windowBackground">@color/hub_background</item>
+        <item name="android:statusBarColor">#FFFFFF</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">#FFFFFF</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:fontFamily">sans</item>
+    </style>
+
+    <style name="Theme.UtilityHub.Dark" parent="Theme.MaterialComponents.NoActionBar">
+        <item name="colorPrimary">#90A4AE</item>
+        <item name="colorPrimaryVariant">#455A64</item>
+        <item name="colorOnPrimary">#101719</item>
+        <item name="colorSecondary">#80CBC4</item>
+        <item name="android:windowBackground">#121719</item>
+        <item name="android:statusBarColor">#121719</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:navigationBarColor">#121719</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:fontFamily">sans</item>
+    </style>
+</resources>
